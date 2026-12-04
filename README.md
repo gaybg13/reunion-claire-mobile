@@ -1,5 +1,7 @@
 # Réunion Claire - téléphone
 
+[Ouvrir l’application sur téléphone](https://gaybg13.github.io/reunion-claire-mobile/)
+
 Application web installable (PWA) en français, conçue pour Android et iPhone. Ce dépôt ne contient aucune réunion réelle, aucune clé API et aucun compte.
 
 - Enregistre le micro à la demande ou importe un audio, une vidéo compatible ou une transcription.
