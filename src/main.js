@@ -94,7 +94,7 @@ function list(xs,parent,empty,tag='ul'){
 function show(data,fallback=false){
  report=data;draft=fallback;
  const r=$('report');r.replaceChildren();
- $('result-note').textContent=fallback?'Mode secours : extraits repérés automatiquement, sans synthèse IA. À relire.':'Synthèse locale. Vérifie les noms, décisions et échéances avant diffusion.';
+ $('result-note').textContent=fallback?'Mode secours : extraits repérés automatiquement, sans synthèse IA. À relire.':'Synthèse locale construite à partir des passages de la réunion. Vérifie le rapport avant diffusion.';
  element('h3','En bref',r);list(data.bref,r,'Aucun élément identifié.');
  element('h3','Synthèse des échanges',r);
  for(const t of data.themes){element('h4',t.titre,r);if(t.resume.length)list(t.resume,r,'');for(const d of t.decisions)element('p','Décision : '+d,r).className='decision';}

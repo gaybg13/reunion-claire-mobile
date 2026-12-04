@@ -4,7 +4,7 @@ Application web installable (PWA) en français, conçue pour Android et iPhone. 
 
 - Enregistre le micro à la demande ou importe un audio, une vidéo compatible ou une transcription.
 - Transcription locale avec Whisper, texte modifiable.
-- Synthèse locale avec Qwen : **En bref**, synthèse par thème et décisions explicites, **Actions à mettre en place**, puis **Points à clarifier** (sujets débattus et non tranchés).
+- Synthèse locale extractive avec MiniLM multilingue : **En bref**, synthèse par thème et décisions explicites, **Actions à mettre en place**, puis **Points à clarifier** (sujets débattus et non tranchés).
 - Export **Word** et transcription séparée. Une échéance n’apparaît que si elle est donnée. Pas de responsable obligatoire.
 - Si le modèle de synthèse n’aboutit pas, le brouillon par extraction est clairement signalé. Relis le rapport avant diffusion.
 
@@ -27,6 +27,6 @@ Le build statique est dans `dist/`. Le micro fonctionne sur une page **HTTPS** o
 
 Seuls les modèles IA et les ressources de l’application sont téléchargés. Le contenu des réunions reste dans le navigateur. Les exports sont effectués sur action de l’utilisateur. Sauvegarde l’audio ou le Word avant de quitter ; l’application ne conserve pas d’historique.
  
-Au premier essai, prévois du Wi-Fi, de l’espace et de la mémoire disponibles. Le modèle de synthèse est plus lourd que le modèle audio. Un petit téléphone peut interrompre ce calcul ; le brouillon reste disponible. La qualité dépend du micro, du bruit et de la transcription. La PWA ne rejoint pas une visio et ne peut pas garantir l’enregistrement en arrière-plan. Pour Teams, importe un enregistrement autorisé. Informe les participants avant toute capture.
+Au premier essai, prévois du Wi-Fi, de l’espace et de la mémoire disponibles. Les deux modèles sont téléchargés pour fonctionner localement. Un petit téléphone peut interrompre ce calcul ; le brouillon reste disponible. La qualité dépend du micro, du bruit et de la transcription. La PWA ne rejoint pas une visio et ne peut pas garantir l’enregistrement en arrière-plan. Pour Teams, importe un enregistrement autorisé. Informe les participants avant toute capture.
  
-Modèles publics : [Whisper tiny](https://huggingface.co/Xenova/whisper-tiny), [Qwen2.5 0.5B](https://huggingface.co/onnx-community/Qwen2.5-0.5B-Instruct). Traitement dans un worker avec [Transformers.js](https://huggingface.co/docs/transformers.js/en/index).
+Modèles publics : [Whisper tiny](https://huggingface.co/Xenova/whisper-tiny), [MiniLM multilingue](https://huggingface.co/Xenova/paraphrase-multilingual-MiniLM-L12-v2). Traitement dans un worker avec [Transformers.js](https://huggingface.co/docs/transformers.js/en/index).
